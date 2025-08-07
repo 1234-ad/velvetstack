@@ -1,0 +1,2 @@
+Frontend: https://velvet-ai-client.netlify.app
+Backend: https://velvet-ai-server.onrender.com
